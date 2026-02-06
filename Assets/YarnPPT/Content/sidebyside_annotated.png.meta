@@ -1,0 +1,741 @@
+fileFormatVersion: 2
+guid: 5b36b1e31a6679c41b545ebb1a088627
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4532066424023151935
+    second: sidebyside_annotated_0
+  - first:
+      213: -476759146346724098
+    second: sidebyside_annotated_1
+  - first:
+      213: 209963729004722348
+    second: sidebyside_annotated_2
+  - first:
+      213: -7530092736906650968
+    second: sidebyside_annotated_3
+  - first:
+      213: -1560474252946880124
+    second: sidebyside_annotated_4
+  - first:
+      213: -1031400992098176078
+    second: sidebyside_annotated_5
+  - first:
+      213: 8401687766233275038
+    second: sidebyside_annotated_6
+  - first:
+      213: 4110935420775299021
+    second: sidebyside_annotated_7
+  - first:
+      213: -5397453533508186130
+    second: sidebyside_annotated_8
+  - first:
+      213: 1792918003494354851
+    second: sidebyside_annotated_9
+  - first:
+      213: -649622322659881766
+    second: sidebyside_annotated_10
+  - first:
+      213: -4860942934649229427
+    second: sidebyside_annotated_11
+  - first:
+      213: -141153650290187990
+    second: sidebyside_annotated_12
+  - first:
+      213: 4562583248608708880
+    second: sidebyside_annotated_13
+  - first:
+      213: 6560561263429576152
+    second: sidebyside_annotated_14
+  - first:
+      213: 5425434368257054171
+    second: sidebyside_annotated_15
+  - first:
+      213: -6716311173999974005
+    second: sidebyside_annotated_16
+  - first:
+      213: 5816955542035236432
+    second: sidebyside_annotated_17
+  - first:
+      213: -7014592186580287128
+    second: sidebyside_annotated_18
+  - first:
+      213: 6868121442194304240
+    second: sidebyside_annotated_19
+  - first:
+      213: -2273814030795934680
+    second: sidebyside_annotated_20
+  - first:
+      213: 5306588189419607379
+    second: sidebyside_annotated_21
+  - first:
+      213: -7660053061140216180
+    second: sidebyside_annotated_22
+  - first:
+      213: 1246856945115557180
+    second: sidebyside_annotated_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sidebyside_annotated_0
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 1503
+        width: 4650
+        height: 3868
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f35ff56966225ee30800000000000000
+      internalID: 4532066424023151935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sidebyside_annotated_1
+      rect:
+        serializedVersion: 2
+        x: 5215
+        y: 1137
+        width: 4650
+        height: 4234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef4c59615163269f0800000000000000
+      internalID: -476759146346724098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sidebyside_annotated_2
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 1377
+        width: 62
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca8fa0b26e0f9e200800000000000000
+      internalID: 209963729004722348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sidebyside_annotated_3
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 1457
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aa1eea4d8cbf7790800000000000000
+      internalID: -7530092736906650968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sidebyside_annotated_4
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 1379
+        width: 66
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48945f74fe4185ae0800000000000000
+      internalID: -1560474252946880124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sidebyside_annotated_5
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 1389
+        width: 57
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b3b005234abfa1f0800000000000000
+      internalID: -1031400992098176078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sidebyside_annotated_6
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 1389
+        width: 57
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a5414628ac89470800000000000000
+      internalID: 8401687766233275038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sidebyside_annotated_7
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 1377
+        width: 65
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc7f1e90cf9fc0930800000000000000
+      internalID: 4110935420775299021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sidebyside_annotated_8
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 1379
+        width: 62
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eef4193bb946815b0800000000000000
+      internalID: -5397453533508186130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sidebyside_annotated_9
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 1379
+        width: 59
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3affea5cc69b1e810800000000000000
+      internalID: 1792918003494354851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sidebyside_annotated_10
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 1389
+        width: 59
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adc81bb70f31cf6f0800000000000000
+      internalID: -649622322659881766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sidebyside_annotated_11
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 1389
+        width: 58
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8fa9c2c7267a8cb0800000000000000
+      internalID: -4860942934649229427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sidebyside_annotated_12
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 1233
+        width: 60
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2124bfb0858a0ef0800000000000000
+      internalID: -141153650290187990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sidebyside_annotated_13
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 1233
+        width: 60
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 019487f7a4d815f30800000000000000
+      internalID: 4562583248608708880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sidebyside_annotated_14
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 1233
+        width: 61
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d568e1b5bbcb0b50800000000000000
+      internalID: 6560561263429576152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sidebyside_annotated_15
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 1207
+        width: 60
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd5582010d30b4b40800000000000000
+      internalID: 5425434368257054171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sidebyside_annotated_16
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 1207
+        width: 60
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b89aeb0629edac2a0800000000000000
+      internalID: -6716311173999974005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sidebyside_annotated_17
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 1207
+        width: 61
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0560045fe3af9b050800000000000000
+      internalID: 5816955542035236432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sidebyside_annotated_18
+      rect:
+        serializedVersion: 2
+        x: 5335
+        y: 972
+        width: 45
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 861c6aa329927ae90800000000000000
+      internalID: -7014592186580287128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sidebyside_annotated_19
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 255
+        width: 1194
+        height: 522
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc2c341018705f50800000000000000
+      internalID: 6868121442194304240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sidebyside_annotated_20
+      rect:
+        serializedVersion: 2
+        x: 2495
+        y: 255
+        width: 1194
+        height: 522
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 824fb19af2ac170e0800000000000000
+      internalID: -2273814030795934680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sidebyside_annotated_21
+      rect:
+        serializedVersion: 2
+        x: 3839
+        y: 255
+        width: 1194
+        height: 522
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35593afb7d9c4a940800000000000000
+      internalID: 5306588189419607379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sidebyside_annotated_22
+      rect:
+        serializedVersion: 2
+        x: 5183
+        y: 255
+        width: 1194
+        height: 522
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c86081a535602b590800000000000000
+      internalID: -7660053061140216180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sidebyside_annotated_23
+      rect:
+        serializedVersion: 2
+        x: 6527
+        y: 255
+        width: 1194
+        height: 522
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3d675319c9bd4110800000000000000
+      internalID: 1246856945115557180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sidebyside_annotated_0: 4532066424023151935
+      sidebyside_annotated_1: -476759146346724098
+      sidebyside_annotated_10: -649622322659881766
+      sidebyside_annotated_11: -4860942934649229427
+      sidebyside_annotated_12: -141153650290187990
+      sidebyside_annotated_13: 4562583248608708880
+      sidebyside_annotated_14: 6560561263429576152
+      sidebyside_annotated_15: 5425434368257054171
+      sidebyside_annotated_16: -6716311173999974005
+      sidebyside_annotated_17: 5816955542035236432
+      sidebyside_annotated_18: -7014592186580287128
+      sidebyside_annotated_19: 6868121442194304240
+      sidebyside_annotated_2: 209963729004722348
+      sidebyside_annotated_20: -2273814030795934680
+      sidebyside_annotated_21: 5306588189419607379
+      sidebyside_annotated_22: -7660053061140216180
+      sidebyside_annotated_23: 1246856945115557180
+      sidebyside_annotated_3: -7530092736906650968
+      sidebyside_annotated_4: -1560474252946880124
+      sidebyside_annotated_5: -1031400992098176078
+      sidebyside_annotated_6: 8401687766233275038
+      sidebyside_annotated_7: 4110935420775299021
+      sidebyside_annotated_8: -5397453533508186130
+      sidebyside_annotated_9: 1792918003494354851
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

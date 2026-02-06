@@ -1,0 +1,2899 @@
+fileFormatVersion: 2
+guid: f5bc75ed4676a414eb2cf8b246f436ed
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5426422231544452226
+    second: diagram5_0
+  - first:
+      213: -2190240922846242191
+    second: diagram5_1
+  - first:
+      213: -8184476531793879790
+    second: diagram5_2
+  - first:
+      213: 1326350662356657763
+    second: diagram5_3
+  - first:
+      213: 4099934136387630388
+    second: diagram5_4
+  - first:
+      213: -2155279961498575385
+    second: diagram5_5
+  - first:
+      213: -24812304535852175
+    second: diagram5_6
+  - first:
+      213: 7303970656769748056
+    second: diagram5_7
+  - first:
+      213: 3677977448309479690
+    second: diagram5_8
+  - first:
+      213: 8554616519966666072
+    second: diagram5_9
+  - first:
+      213: 6912077568936368434
+    second: diagram5_10
+  - first:
+      213: -6724451880937858562
+    second: diagram5_11
+  - first:
+      213: -5812782906647042097
+    second: diagram5_12
+  - first:
+      213: 4137175905115583365
+    second: diagram5_13
+  - first:
+      213: 9032613421071404153
+    second: diagram5_14
+  - first:
+      213: -8850818093662163434
+    second: diagram5_15
+  - first:
+      213: -869484859384096316
+    second: diagram5_16
+  - first:
+      213: -3967442961527782940
+    second: diagram5_17
+  - first:
+      213: 231404805946875238
+    second: diagram5_18
+  - first:
+      213: 7566709518370425300
+    second: diagram5_19
+  - first:
+      213: 8515992429138286327
+    second: diagram5_20
+  - first:
+      213: 6638448714060368086
+    second: diagram5_21
+  - first:
+      213: -2676985505950587887
+    second: diagram5_22
+  - first:
+      213: 5838415635507128507
+    second: diagram5_23
+  - first:
+      213: 1908980274389390958
+    second: diagram5_24
+  - first:
+      213: -8843913391693417259
+    second: diagram5_25
+  - first:
+      213: -2886598433078293236
+    second: diagram5_26
+  - first:
+      213: 1963317327142936465
+    second: diagram5_27
+  - first:
+      213: -6440945637400889874
+    second: diagram5_28
+  - first:
+      213: -557841804219705741
+    second: diagram5_29
+  - first:
+      213: -4011408162713880283
+    second: diagram5_30
+  - first:
+      213: -4895118140451824081
+    second: diagram5_31
+  - first:
+      213: -5858111781050489763
+    second: diagram5_32
+  - first:
+      213: 8307225800178882871
+    second: diagram5_33
+  - first:
+      213: -5254764683175603762
+    second: diagram5_34
+  - first:
+      213: 5498013628254565650
+    second: diagram5_35
+  - first:
+      213: -7117401365421133390
+    second: diagram5_36
+  - first:
+      213: 1323292171433002646
+    second: diagram5_37
+  - first:
+      213: -3462595376891096853
+    second: diagram5_38
+  - first:
+      213: -7435286226680339371
+    second: diagram5_39
+  - first:
+      213: 7159128527468922015
+    second: diagram5_40
+  - first:
+      213: -4429817662109395791
+    second: diagram5_41
+  - first:
+      213: 3028889695066472500
+    second: diagram5_42
+  - first:
+      213: 5676220182953663807
+    second: diagram5_43
+  - first:
+      213: -6234490262714462353
+    second: diagram5_44
+  - first:
+      213: 3661139909115265490
+    second: diagram5_45
+  - first:
+      213: 6201374685145822029
+    second: diagram5_46
+  - first:
+      213: -1220672037814353768
+    second: diagram5_47
+  - first:
+      213: -7055356873710957332
+    second: diagram5_48
+  - first:
+      213: 5488236536387317939
+    second: diagram5_49
+  - first:
+      213: 5543610735939591064
+    second: diagram5_50
+  - first:
+      213: -2953767841859737152
+    second: diagram5_51
+  - first:
+      213: -5292706890169341055
+    second: diagram5_52
+  - first:
+      213: 6186255323703822712
+    second: diagram5_53
+  - first:
+      213: 3971854903852037826
+    second: diagram5_54
+  - first:
+      213: 5381731378797800099
+    second: diagram5_55
+  - first:
+      213: -8371894422391707227
+    second: diagram5_56
+  - first:
+      213: 5838137526575467512
+    second: diagram5_57
+  - first:
+      213: -7508481692956110783
+    second: diagram5_58
+  - first:
+      213: -5175354982920032278
+    second: diagram5_59
+  - first:
+      213: -9027829133982473989
+    second: diagram5_60
+  - first:
+      213: -6403305183929536731
+    second: diagram5_61
+  - first:
+      213: -5601141525789522821
+    second: diagram5_62
+  - first:
+      213: -1416659901712334758
+    second: diagram5_63
+  - first:
+      213: -1459013176374868598
+    second: diagram5_64
+  - first:
+      213: 162639880511622121
+    second: diagram5_65
+  - first:
+      213: -8610631408358558121
+    second: diagram5_66
+  - first:
+      213: -5367499713796314279
+    second: diagram5_67
+  - first:
+      213: -1803497382744821632
+    second: diagram5_68
+  - first:
+      213: 6844045931277725047
+    second: diagram5_69
+  - first:
+      213: -8290743243495306778
+    second: diagram5_70
+  - first:
+      213: -2722219311724260140
+    second: diagram5_71
+  - first:
+      213: 6370357103062554367
+    second: diagram5_72
+  - first:
+      213: 3277674287869206108
+    second: diagram5_73
+  - first:
+      213: 4851377060816674806
+    second: diagram5_74
+  - first:
+      213: 7624314937205786136
+    second: diagram5_75
+  - first:
+      213: 3531751360435629342
+    second: diagram5_76
+  - first:
+      213: 3144276410156570236
+    second: diagram5_77
+  - first:
+      213: -642110524667902755
+    second: diagram5_78
+  - first:
+      213: -6129816985002891280
+    second: diagram5_79
+  - first:
+      213: -5606944990402835690
+    second: diagram5_80
+  - first:
+      213: -7200353770448975144
+    second: diagram5_81
+  - first:
+      213: 6214633117162205697
+    second: diagram5_82
+  - first:
+      213: 8852048620086246508
+    second: diagram5_83
+  - first:
+      213: 8816599824425669923
+    second: diagram5_84
+  - first:
+      213: -5874676389324999831
+    second: diagram5_85
+  - first:
+      213: 6475030469037891435
+    second: diagram5_86
+  - first:
+      213: -3649403963650966525
+    second: diagram5_87
+  - first:
+      213: 6099467023569536300
+    second: diagram5_88
+  - first:
+      213: 8858819622750674
+    second: diagram5_89
+  - first:
+      213: 4163030084307764535
+    second: diagram5_90
+  - first:
+      213: -4436275312429786894
+    second: diagram5_91
+  - first:
+      213: -8177727999779127678
+    second: diagram5_92
+  - first:
+      213: 5688792314671748233
+    second: diagram5_93
+  - first:
+      213: 6214747758536626717
+    second: diagram5_94
+  - first:
+      213: 1052827517514972383
+    second: diagram5_95
+  - first:
+      213: -56787960066506740
+    second: diagram5_96
+  - first:
+      213: -3404019089873453942
+    second: diagram5_97
+  - first:
+      213: -2838407071189999776
+    second: diagram5_98
+  - first:
+      213: 8953256913094015277
+    second: diagram5_99
+  - first:
+      213: 3802818810637026880
+    second: diagram5_100
+  - first:
+      213: -1432811538999810943
+    second: diagram5_101
+  - first:
+      213: 1788973883371109159
+    second: diagram5_102
+  - first:
+      213: -6010282567457075099
+    second: diagram5_103
+  - first:
+      213: -3843532332992079469
+    second: diagram5_104
+  - first:
+      213: -4413335136014917992
+    second: diagram5_105
+  - first:
+      213: 3131373197335522706
+    second: diagram5_106
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: diagram5_0
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 1477
+        width: 81
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2845d78e4468e4b40800000000000000
+      internalID: 5426422231544452226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_1
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 1483
+        width: 98
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ad93d2c73ba91e0800000000000000
+      internalID: -2190240922846242191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_2
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 1483
+        width: 97
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d97e125f5ea6e80800000000000000
+      internalID: -8184476531793879790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_3
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 1483
+        width: 97
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3666f5d66e4286210800000000000000
+      internalID: 1326350662356657763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_4
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 1483
+        width: 98
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 435f1e9ef54e5e830800000000000000
+      internalID: 4099934136387630388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_5
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 1483
+        width: 98
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ed1c5f4b48e612e0800000000000000
+      internalID: -2155279961498575385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_6
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 1483
+        width: 98
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17be41a2759d7aff0800000000000000
+      internalID: -24812304535852175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_7
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 1483
+        width: 97
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85c23ae3d9aec5560800000000000000
+      internalID: 7303970656769748056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_8
+      rect:
+        serializedVersion: 2
+        x: 1602
+        y: 1483
+        width: 97
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a095262a00dca0330800000000000000
+      internalID: 3677977448309479690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_9
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1483
+        width: 97
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d2d4e866a18b670800000000000000
+      internalID: 8554616519966666072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_10
+      rect:
+        serializedVersion: 2
+        x: 1853
+        y: 1483
+        width: 98
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 239d56c5de1acef50800000000000000
+      internalID: 6912077568936368434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_11
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 1483
+        width: 98
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef9dd7754a2fda2a0800000000000000
+      internalID: -6724451880937858562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_12
+      rect:
+        serializedVersion: 2
+        x: 2105
+        y: 1483
+        width: 97
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc727dc6eb8d45fa0800000000000000
+      internalID: -5812782906647042097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_13
+      rect:
+        serializedVersion: 2
+        x: 2231
+        y: 1483
+        width: 97
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58338b5e0933a6930800000000000000
+      internalID: 4137175905115583365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_14
+      rect:
+        serializedVersion: 2
+        x: 2357
+        y: 1483
+        width: 97
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97c0364bc0a4a5d70800000000000000
+      internalID: 9032613421071404153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_15
+      rect:
+        serializedVersion: 2
+        x: 2482
+        y: 1483
+        width: 98
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61eaaa366d39b2580800000000000000
+      internalID: -8850818093662163434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_16
+      rect:
+        serializedVersion: 2
+        x: 2608
+        y: 1483
+        width: 98
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c994da8028fee3f0800000000000000
+      internalID: -869484859384096316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_17
+      rect:
+        serializedVersion: 2
+        x: 2734
+        y: 1483
+        width: 97
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e1438b95afc0f8c0800000000000000
+      internalID: -3967442961527782940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_18
+      rect:
+        serializedVersion: 2
+        x: 2860
+        y: 1483
+        width: 97
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d18c9e17d163300800000000000000
+      internalID: 231404805946875238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_19
+      rect:
+        serializedVersion: 2
+        x: 2986
+        y: 1483
+        width: 97
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d94901873a520960800000000000000
+      internalID: 7566709518370425300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_20
+      rect:
+        serializedVersion: 2
+        x: 3111
+        y: 1483
+        width: 98
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f614b0aef1ee2670800000000000000
+      internalID: 8515992429138286327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_21
+      rect:
+        serializedVersion: 2
+        x: 3237
+        y: 1483
+        width: 98
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d88735fee1802c50800000000000000
+      internalID: 6638448714060368086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_22
+      rect:
+        serializedVersion: 2
+        x: 3363
+        y: 1483
+        width: 98
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11422f89ddf69dad0800000000000000
+      internalID: -2676985505950587887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_23
+      rect:
+        serializedVersion: 2
+        x: 3489
+        y: 1483
+        width: 97
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb82d755618360150800000000000000
+      internalID: 5838415635507128507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_24
+      rect:
+        serializedVersion: 2
+        x: 3615
+        y: 1483
+        width: 97
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e661532027f0e7a10800000000000000
+      internalID: 1908980274389390958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_25
+      rect:
+        serializedVersion: 2
+        x: 3740
+        y: 1483
+        width: 98
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d43bc790ab144580800000000000000
+      internalID: -8843913391693417259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_26
+      rect:
+        serializedVersion: 2
+        x: 3866
+        y: 1483
+        width: 58
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d4b2bd40eb0f7d0800000000000000
+      internalID: -2886598433078293236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_27
+      rect:
+        serializedVersion: 2
+        x: 3935
+        y: 1343
+        width: 682
+        height: 298
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f59b9f4ba1f3b10800000000000000
+      internalID: 1963317327142936465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_28
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 1364
+        width: 120
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee53e11811a2d96a0800000000000000
+      internalID: -6440945637400889874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_29
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 1412
+        width: 24
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3761f9aa5d52248f0800000000000000
+      internalID: -557841804219705741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_30
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 1055
+        width: 682
+        height: 298
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5293654878d9458c0800000000000000
+      internalID: -4011408162713880283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_31
+      rect:
+        serializedVersion: 2
+        x: 4216
+        y: 1263
+        width: 120
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e5cc89cfb011cb0800000000000000
+      internalID: -4895118140451824081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_32
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 1195
+        width: 36
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5464fb6f5ec3bea0800000000000000
+      internalID: -5858111781050489763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_33
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 1189
+        width: 59
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7395f980ad1394370800000000000000
+      internalID: 8307225800178882871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_34
+      rect:
+        serializedVersion: 2
+        x: 4267
+        y: 1157
+        width: 18
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec1dc019c535317b0800000000000000
+      internalID: -5254764683175603762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_35
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 1099
+        width: 24
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 215be52e34edc4c40800000000000000
+      internalID: 5498013628254565650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_36
+      rect:
+        serializedVersion: 2
+        x: 4267
+        y: 1076
+        width: 18
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b17132fa29e93d90800000000000000
+      internalID: -7117401365421133390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_37
+      rect:
+        serializedVersion: 2
+        x: 5087
+        y: 847
+        width: 682
+        height: 298
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 696c15408374d5210800000000000000
+      internalID: 1323292171433002646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_38
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 947
+        width: 18
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be01f7fa9d362ffc0800000000000000
+      internalID: -3462595376891096853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_39
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 543
+        width: 1066
+        height: 522
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5542d57129e80d890800000000000000
+      internalID: -7435286226680339371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_40
+      rect:
+        serializedVersion: 2
+        x: 2787
+        y: 997
+        width: 50
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94862d07755a5360800000000000000
+      internalID: 7159128527468922015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_41
+      rect:
+        serializedVersion: 2
+        x: 2888
+        y: 997
+        width: 11
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b4d7367e402682c0800000000000000
+      internalID: -4429817662109395791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_42
+      rect:
+        serializedVersion: 2
+        x: 2905
+        y: 1047
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43047424127c80a20800000000000000
+      internalID: 3028889695066472500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_43
+      rect:
+        serializedVersion: 2
+        x: 3060
+        y: 997
+        width: 38
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3d1bd7be2cf5ce40800000000000000
+      internalID: 5676220182953663807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_44
+      rect:
+        serializedVersion: 2
+        x: 3102
+        y: 1047
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6fc5474324aa79a0800000000000000
+      internalID: -6234490262714462353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_45
+      rect:
+        serializedVersion: 2
+        x: 3301
+        y: 543
+        width: 1508
+        height: 522
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d142db895bfec230800000000000000
+      internalID: 3661139909115265490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_46
+      rect:
+        serializedVersion: 2
+        x: 5007
+        y: 936
+        width: 69
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d43773b7b65bf0650800000000000000
+      internalID: 6201374685145822029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_47
+      rect:
+        serializedVersion: 2
+        x: 2260
+        y: 795
+        width: 479
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 890c2debf3d4f0fe0800000000000000
+      internalID: -1220672037814353768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_48
+      rect:
+        serializedVersion: 2
+        x: 2840
+        y: 996
+        width: 43
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cec09d2ed46561e90800000000000000
+      internalID: -7055356873710957332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_49
+      rect:
+        serializedVersion: 2
+        x: 2906
+        y: 997
+        width: 11
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b0bfaa4d022a2c40800000000000000
+      internalID: 5488236536387317939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_50
+      rect:
+        serializedVersion: 2
+        x: 2921
+        y: 997
+        width: 43
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89b98b0d79cdeec40800000000000000
+      internalID: 5543610735939591064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_51
+      rect:
+        serializedVersion: 2
+        x: 2964
+        y: 996
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c96afc2ccb1207d0800000000000000
+      internalID: -2953767841859737152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_52
+      rect:
+        serializedVersion: 2
+        x: 3011
+        y: 997
+        width: 26
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ba13710278c86b0800000000000000
+      internalID: -5292706890169341055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_53
+      rect:
+        serializedVersion: 2
+        x: 3103
+        y: 997
+        width: 11
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8794c33d07ef9d550800000000000000
+      internalID: 6186255323703822712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_54
+      rect:
+        serializedVersion: 2
+        x: 3121
+        y: 997
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c67e73cdfcde1730800000000000000
+      internalID: 3971854903852037826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_55
+      rect:
+        serializedVersion: 2
+        x: 3165
+        y: 996
+        width: 43
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aae0d5ec20cfaa40800000000000000
+      internalID: 5381731378797800099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_56
+      rect:
+        serializedVersion: 2
+        x: 3253
+        y: 744
+        width: 479
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a9a448016e01db80800000000000000
+      internalID: -8371894422391707227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_57
+      rect:
+        serializedVersion: 2
+        x: 4964
+        y: 981
+        width: 64
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fb886d062b350150800000000000000
+      internalID: 5838137526575467512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_58
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 655
+        width: 682
+        height: 298
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 140d3d09ea38cc790800000000000000
+      internalID: -7508481692956110783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_59
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 820
+        width: 24
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aefe08030127d28b0800000000000000
+      internalID: -5175354982920032278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_60
+      rect:
+        serializedVersion: 2
+        x: 4939
+        y: 909
+        width: 24
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf06d00fb35b6b280800000000000000
+      internalID: -9027829133982473989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_61
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 744
+        width: 154
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52f66738cd3e227a0800000000000000
+      internalID: -6403305183929536731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_62
+      rect:
+        serializedVersion: 2
+        x: 2720
+        y: 773
+        width: 50
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7440aa557fb442b0800000000000000
+      internalID: -5601141525789522821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_63
+      rect:
+        serializedVersion: 2
+        x: 2820
+        y: 773
+        width: 12
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5085ee3353075ce0800000000000000
+      internalID: -1416659901712334758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_64
+      rect:
+        serializedVersion: 2
+        x: 2838
+        y: 823
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a85cf8b0f3b80cbe0800000000000000
+      internalID: -1459013176374868598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_65
+      rect:
+        serializedVersion: 2
+        x: 2991
+        y: 772
+        width: 55
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb05301c10d14200800000000000000
+      internalID: 162639880511622121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_66
+      rect:
+        serializedVersion: 2
+        x: 3096
+        y: 772
+        width: 28
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75677fcea54e08880800000000000000
+      internalID: -8610631408358558121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_67
+      rect:
+        serializedVersion: 2
+        x: 3127
+        y: 823
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95be823d27fc285b0800000000000000
+      internalID: -5367499713796314279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_68
+      rect:
+        serializedVersion: 2
+        x: 4933
+        y: 820
+        width: 24
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 080f52c8fa0b8f6e0800000000000000
+      internalID: -1803497382744821632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_69
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 795
+        width: 51
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d2440638feafe50800000000000000
+      internalID: 6844045931277725047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_70
+      rect:
+        serializedVersion: 2
+        x: 2773
+        y: 772
+        width: 43
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e90e7f32fc51fc80800000000000000
+      internalID: -8290743243495306778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_71
+      rect:
+        serializedVersion: 2
+        x: 2839
+        y: 773
+        width: 11
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d497fb75fbb83ad0800000000000000
+      internalID: -2722219311724260140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_72
+      rect:
+        serializedVersion: 2
+        x: 2853
+        y: 773
+        width: 44
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff61e6c980e086850800000000000000
+      internalID: 6370357103062554367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_73
+      rect:
+        serializedVersion: 2
+        x: 2897
+        y: 772
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5e10e12663ac7d20800000000000000
+      internalID: 3277674287869206108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_74
+      rect:
+        serializedVersion: 2
+        x: 2944
+        y: 773
+        width: 26
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ffd47dabbd835340800000000000000
+      internalID: 4851377060816674806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_75
+      rect:
+        serializedVersion: 2
+        x: 3052
+        y: 756
+        width: 43
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8160bdf3a020fc960800000000000000
+      internalID: 7624314937205786136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_76
+      rect:
+        serializedVersion: 2
+        x: 3128
+        y: 773
+        width: 11
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1da4c9762d430130800000000000000
+      internalID: 3531751360435629342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_77
+      rect:
+        serializedVersion: 2
+        x: 3144
+        y: 772
+        width: 43
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c76d5076cb6b2ab20800000000000000
+      internalID: 3144276410156570236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_78
+      rect:
+        serializedVersion: 2
+        x: 3192
+        y: 773
+        width: 40
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd441ae31e3c617f0800000000000000
+      internalID: -642110524667902755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_79
+      rect:
+        serializedVersion: 2
+        x: 3237
+        y: 772
+        width: 38
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f72fb6ede38eeaa0800000000000000
+      internalID: -6129816985002891280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_80
+      rect:
+        serializedVersion: 2
+        x: 4820
+        y: 795
+        width: 41
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61b02e3fc312032b0800000000000000
+      internalID: -5606944990402835690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_81
+      rect:
+        serializedVersion: 2
+        x: 4868
+        y: 789
+        width: 64
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8da8e371564331c90800000000000000
+      internalID: -7200353770448975144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_82
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 699
+        width: 24
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 102f4ddb4efce3650800000000000000
+      internalID: 6214633117162205697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_83
+      rect:
+        serializedVersion: 2
+        x: 4933
+        y: 717
+        width: 24
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c3abed15bc8da70800000000000000
+      internalID: 8852048620086246508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_84
+      rect:
+        serializedVersion: 2
+        x: 5087
+        y: 463
+        width: 682
+        height: 298
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 325d9a5f3dada5a70800000000000000
+      internalID: 8816599824425669923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_85
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 547
+        width: 18
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 963b8e303f4f87ea0800000000000000
+      internalID: -5874676389324999831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_86
+      rect:
+        serializedVersion: 2
+        x: 2260
+        y: 520
+        width: 456
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6f95d8c7edebd950800000000000000
+      internalID: 6475030469037891435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_87
+      rect:
+        serializedVersion: 2
+        x: 4939
+        y: 628
+        width: 24
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30c7ea03e66ba5dc0800000000000000
+      internalID: -3649403963650966525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_88
+      rect:
+        serializedVersion: 2
+        x: 5007
+        y: 552
+        width: 69
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c25421b01f8a5a450800000000000000
+      internalID: 6099467023569536300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_89
+      rect:
+        serializedVersion: 2
+        x: 2763
+        y: 548
+        width: 46
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d94ebcac097f1000800000000000000
+      internalID: 8858819622750674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_90
+      rect:
+        serializedVersion: 2
+        x: 2859
+        y: 549
+        width: 12
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 735cd641ecd06c930800000000000000
+      internalID: 4163030084307764535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_91
+      rect:
+        serializedVersion: 2
+        x: 2963
+        y: 548
+        width: 27
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f899c49b1f2f62c0800000000000000
+      internalID: -4436275312429786894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_92
+      rect:
+        serializedVersion: 2
+        x: 3012
+        y: 548
+        width: 56
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e366f26bfd28e80800000000000000
+      internalID: -8177727999779127678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_93
+      rect:
+        serializedVersion: 2
+        x: 3117
+        y: 548
+        width: 28
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9845bfc3876a2fe40800000000000000
+      internalID: 5688792314671748233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_94
+      rect:
+        serializedVersion: 2
+        x: 3148
+        y: 599
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d121b34c8283f3650800000000000000
+      internalID: 6214747758536626717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_95
+      rect:
+        serializedVersion: 2
+        x: 4964
+        y: 603
+        width: 64
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdc7c3f8c056c9e00800000000000000
+      internalID: 1052827517514972383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_96
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 255
+        width: 682
+        height: 298
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0087b4b6af363ff0800000000000000
+      internalID: -56787960066506740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_97
+      rect:
+        serializedVersion: 2
+        x: 2812
+        y: 548
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8cb17b4cae72c0d0800000000000000
+      internalID: -3404019089873453942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_98
+      rect:
+        serializedVersion: 2
+        x: 2875
+        y: 548
+        width: 43
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06f53c9aec3fb98d0800000000000000
+      internalID: -2838407071189999776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_99
+      rect:
+        serializedVersion: 2
+        x: 2921
+        y: 548
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2977cfd9bb504c70800000000000000
+      internalID: 8953256913094015277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_100
+      rect:
+        serializedVersion: 2
+        x: 3073
+        y: 532
+        width: 43
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04681316f8356c430800000000000000
+      internalID: 3802818810637026880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_101
+      rect:
+        serializedVersion: 2
+        x: 3149
+        y: 549
+        width: 11
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 184e5d32f71ad1ce0800000000000000
+      internalID: -1432811538999810943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_102
+      rect:
+        serializedVersion: 2
+        x: 3165
+        y: 548
+        width: 44
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72b39ceb446b3d810800000000000000
+      internalID: 1788973883371109159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_103
+      rect:
+        serializedVersion: 2
+        x: 3214
+        y: 549
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5609ff649df279ca0800000000000000
+      internalID: -6010282567457075099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_104
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 420
+        width: 24
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 399574105b709aac0800000000000000
+      internalID: -3843532332992079469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_105
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 395
+        width: 36
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89e941f931fa0c2c0800000000000000
+      internalID: -4413335136014917992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diagram5_106
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 395
+        width: 59
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29dec5e055fd47b20800000000000000
+      internalID: 3131373197335522706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      diagram5_0: 5426422231544452226
+      diagram5_1: -2190240922846242191
+      diagram5_10: 6912077568936368434
+      diagram5_100: 3802818810637026880
+      diagram5_101: -1432811538999810943
+      diagram5_102: 1788973883371109159
+      diagram5_103: -6010282567457075099
+      diagram5_104: -3843532332992079469
+      diagram5_105: -4413335136014917992
+      diagram5_106: 3131373197335522706
+      diagram5_11: -6724451880937858562
+      diagram5_12: -5812782906647042097
+      diagram5_13: 4137175905115583365
+      diagram5_14: 9032613421071404153
+      diagram5_15: -8850818093662163434
+      diagram5_16: -869484859384096316
+      diagram5_17: -3967442961527782940
+      diagram5_18: 231404805946875238
+      diagram5_19: 7566709518370425300
+      diagram5_2: -8184476531793879790
+      diagram5_20: 8515992429138286327
+      diagram5_21: 6638448714060368086
+      diagram5_22: -2676985505950587887
+      diagram5_23: 5838415635507128507
+      diagram5_24: 1908980274389390958
+      diagram5_25: -8843913391693417259
+      diagram5_26: -2886598433078293236
+      diagram5_27: 1963317327142936465
+      diagram5_28: -6440945637400889874
+      diagram5_29: -557841804219705741
+      diagram5_3: 1326350662356657763
+      diagram5_30: -4011408162713880283
+      diagram5_31: -4895118140451824081
+      diagram5_32: -5858111781050489763
+      diagram5_33: 8307225800178882871
+      diagram5_34: -5254764683175603762
+      diagram5_35: 5498013628254565650
+      diagram5_36: -7117401365421133390
+      diagram5_37: 1323292171433002646
+      diagram5_38: -3462595376891096853
+      diagram5_39: -7435286226680339371
+      diagram5_4: 4099934136387630388
+      diagram5_40: 7159128527468922015
+      diagram5_41: -4429817662109395791
+      diagram5_42: 3028889695066472500
+      diagram5_43: 5676220182953663807
+      diagram5_44: -6234490262714462353
+      diagram5_45: 3661139909115265490
+      diagram5_46: 6201374685145822029
+      diagram5_47: -1220672037814353768
+      diagram5_48: -7055356873710957332
+      diagram5_49: 5488236536387317939
+      diagram5_5: -2155279961498575385
+      diagram5_50: 5543610735939591064
+      diagram5_51: -2953767841859737152
+      diagram5_52: -5292706890169341055
+      diagram5_53: 6186255323703822712
+      diagram5_54: 3971854903852037826
+      diagram5_55: 5381731378797800099
+      diagram5_56: -8371894422391707227
+      diagram5_57: 5838137526575467512
+      diagram5_58: -7508481692956110783
+      diagram5_59: -5175354982920032278
+      diagram5_6: -24812304535852175
+      diagram5_60: -9027829133982473989
+      diagram5_61: -6403305183929536731
+      diagram5_62: -5601141525789522821
+      diagram5_63: -1416659901712334758
+      diagram5_64: -1459013176374868598
+      diagram5_65: 162639880511622121
+      diagram5_66: -8610631408358558121
+      diagram5_67: -5367499713796314279
+      diagram5_68: -1803497382744821632
+      diagram5_69: 6844045931277725047
+      diagram5_7: 7303970656769748056
+      diagram5_70: -8290743243495306778
+      diagram5_71: -2722219311724260140
+      diagram5_72: 6370357103062554367
+      diagram5_73: 3277674287869206108
+      diagram5_74: 4851377060816674806
+      diagram5_75: 7624314937205786136
+      diagram5_76: 3531751360435629342
+      diagram5_77: 3144276410156570236
+      diagram5_78: -642110524667902755
+      diagram5_79: -6129816985002891280
+      diagram5_8: 3677977448309479690
+      diagram5_80: -5606944990402835690
+      diagram5_81: -7200353770448975144
+      diagram5_82: 6214633117162205697
+      diagram5_83: 8852048620086246508
+      diagram5_84: 8816599824425669923
+      diagram5_85: -5874676389324999831
+      diagram5_86: 6475030469037891435
+      diagram5_87: -3649403963650966525
+      diagram5_88: 6099467023569536300
+      diagram5_89: 8858819622750674
+      diagram5_9: 8554616519966666072
+      diagram5_90: 4163030084307764535
+      diagram5_91: -4436275312429786894
+      diagram5_92: -8177727999779127678
+      diagram5_93: 5688792314671748233
+      diagram5_94: 6214747758536626717
+      diagram5_95: 1052827517514972383
+      diagram5_96: -56787960066506740
+      diagram5_97: -3404019089873453942
+      diagram5_98: -2838407071189999776
+      diagram5_99: 8953256913094015277
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

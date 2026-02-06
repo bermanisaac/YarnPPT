@@ -1,0 +1,225 @@
+﻿title: Intro
+layout: title
+position: -598,398
+---
+DELIVERING DIALOGUE #h1
+SOLUTIONS IN NARRATIVE CONTENT DELIVERY #h2
+ISAAC #h3
+<<jump ScopeStatement>>
+===
+
+title: ScopeStatement
+layout: content
+position: -290,210
+---
+Declaration of Scope #title
+* I can speak to a scope of game (narrative) between micro-indie and "AA"
+* This talk is not about how to make the next Baldur's Gate
+* Think about games like these: #bottomImage:games
+<<jump ScopeStatement2>>
+===
+
+title: ScopeStatement2
+layout: content
+position: -116,379
+---
+Think about "narrative" expansively! #title
+_ #blank
+<<beginClickBullets>>
+* Visual novels or traditional dialogue #image:save_the_date
+* In-world interactables #image:dk
+* Quest systems #image:botw_quests
+* Scripted cinematic sequences #image:awake
+<<endClickBullets>>
+_ #blank
+_ #blank
+_ #blank
+_ #blank
+_ #blank
+If someone is writing words for your game,\\nit's possible you need a dialogue system! //#image:none
+<<jump WhyHard>>
+===
+
+title: WhyHard
+layout: content
+position: 145,218
+---
+Why is narrative content delivery hard? #title
+<<waitClick>>
+* Localization #image:baguette
+// * Localization #image:error
+<<waitClick>>
+* Flow control
+* Narrative state management #image:mass_effect
+<<waitClick>>
+* Accessing game data
+* Performing side effects #image:sword_shield
+<<waitClick>>
+* Localization #image:the_bomb
+<<jump CoreAbstraction>>
+===
+
+title: CoreAbstraction
+layout: content
+position: 264,391
+---
+The Core Abstraction #title
+Treat "Dialogue" and "Game" as a traditional producer/consumer model
+<<waitClick>>
+_ #blank
+The dialogue system abstracts:
+* Localization
+* Variable storage
+* Flow control and state management
+...and exposes a simple API for sending lines or side effects to the game itself.
+<<jump SystemDiagram>>
+===
+
+title: SystemDiagram
+layout: image_progression
+---
+The Core Abstraction #title
+<<beginClickBullets>>
+image #image:diagram1
+image #image:diagram2
+image #image:diagram3
+image #image:diagram4
+image #image:diagram5
+image #image:diagram6
+<<endClickBullets>>
+<<jump DialogueScripting>>
+===
+
+title: DialogueScripting
+layout: content
+---
+Dialogue Scripting #title
+The scripts of the game are written in a plain-text low-code format
+Why is this important?
+* Let your writers write content directly
+* Abstract the narrative structure far away from code
+* Easy merges and oversight in review
+* Easy debugging
+<<jump SideBySide>>
+===
+
+title: SideBySide
+layout: image_progression
+---
+Side-by-Side Scripts #title
+image #image:sidebyside_annotated
+<<jump YarnspinnerStudy>>
+===
+
+title: YarnspinnerStudy
+layout: content
+wrap: no-wrap
+---
+Yarn Spinner Case Study #title
+* \<<once>> -- tag content to only be played one time
+\<<once>> #monospace
+...a very long backstory #monospace
+\<<endonce>> #monospace
+Merchant: And what can I sell you today? #monospace
+
+_ #blank
+_ #blank
+<<waitClick>>
+* Line Metadata -- add information about presentation inline with dialogue
+Timmy: Are you kidding me?? \#emote:annoyed #monospace
+<<waitClick>>
+<<jump ReplacementMarkup>>
+===
+
+title: ReplacementMarkup
+layout: content
+wrap: no-wrap
+---
+Case Study: Yarn Spinner #title
+* Text-Replacement Markup -- dynamically modify game text
+_ #blank
+Runner: The race is over! I came in\\n[ordinal value=\{$race_position}\\none="%st" two="%nd" few="%rd" other="%th"/] place! #monospace
+
+<<waitClick>>
+_ #blank
+I think \[select value=\{$gender}\\nm="he" f="she" nb="they" /] will be there! #monospace
+
+<<jump NodeGroups>>
+===
+
+title: NodeGroups
+layout: content
+wrap: no-wrap
+---
+Case Study: Node Groups #title
+Most dialogue systems map a string to a single block of content
+Yarn Spinner introduces Node Groups: One string maps to multiple blocks
+
+_ #blank
+<<waitClick>>
+Each block is given condition tags that indicate\\nwhen the content should be played
+At runtime, dynamically determine which available block should be chosen
+
+_ #blank
+<<waitClick>>
+This can be used for responsive dialogue, dynamic bark
+systems, and non-linear storytelling
+<<jump BuildHades>>
+===
+
+title: BuildHades
+layout: content
+---
+Case Study: Hades #title
+We can use Node Groups to build\\nthe narrative from Hades #image:hades
+After each run, characters in\\nthe hub have reactive dialogue
+_ #blank
+Content should respond to:
+* Type of weapon you're using
+* Enemy you died to
+* Which God boons you got
+* Relationship or story progressions
+<<jump HadesNodes>>
+===
+
+title: HadesNodes
+layout: content
+wrap: no-wrap
+---
+Case Study: Hades #title
+title: PostRunAchilles #monospace
+when: $weapon_used == "SwordAspectZagreus" #monospace
+when: $most_boons == "Ares" #monospace
+--- #monospace
+Achilles: You sure love Ares, huh? #monospace
+<i></i>=== #monospace
+
+_ #blank
+
+title: PostRunAchilles #monospace
+when: $died_to == "Hades" #monospace
+when: $relationship_meg > 2 #monospace
+--- #monospace
+Achilles: Maybe ask Meg for help on that one? #monospace
+<i></i>=== #monospace
+
+<<jump HardStuff>>
+//<<jump BuildHades>>
+===
+
+title: HardStuff
+layout: content
+---
+Remaining Hard Problems #title
+* Content producers need to learn the tooling
+* Dialogue <i>presentation</i> is not addressed
+* Localization is only abstracted, not solved
+_ #blank
+Determining what content to request when is a difficult problem
+<<waitClick>>
+Solutions include:
+* In-script logic
+* Spreadsheets or databases
+* Custom tooling around quests (or equivalent)
+<<jump Intro>>
+===
